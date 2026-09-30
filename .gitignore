@@ -4,3 +4,5 @@ vendor
 .claude
 .superpowers
 docs
+composer.lock
+.phpunit.cache

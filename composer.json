@@ -1,0 +1,70 @@
+{
+    "name": "siberfx/mpesa-payment",
+    "description": "Modern M-Pesa payment gateway for PHP 8.4+ — Safaricom Daraja (Kenya) and Vodacom M-Pesa OpenAPI (Tanzania, DRC, Lesotho). Works standalone or with Laravel 12/13.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "mpesa",
+        "m-pesa",
+        "daraja",
+        "safaricom",
+        "vodacom",
+        "stk push",
+        "lipa na mpesa",
+        "payments",
+        "africa",
+        "kenya",
+        "tanzania",
+        "laravel"
+    ],
+    "authors": [
+        {
+            "name": "Selim Görmüş",
+            "email": "info@siberfx.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "~8.4.0 || ~8.5.0",
+        "ext-json": "*",
+        "ext-openssl": "*",
+        "guzzlehttp/guzzle": "^7.9",
+        "psr/log": "^3.0",
+        "psr/simple-cache": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "suggest": {
+        "laravel/framework": "Required for the Laravel integration (^12.0 || ^13.0)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Siberfx\\MpesaPayment\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Siberfx\\MpesaPayment\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Siberfx\\MpesaPayment\\Laravel\\MpesaServiceProvider"
+            ],
+            "aliases": {
+                "Mpesa": "Siberfx\\MpesaPayment\\Laravel\\Facades\\Mpesa"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
